@@ -1,0 +1,19 @@
+.milk{
+  background-image: url(../assets/naked5.jpeg );
+  color: white;
+  background-repeat: no-repeat;
+  height: 60vh;
+  width: 100%;  
+  border: 1px solid black;
+background-size: cover;
+}
+.ero h1{
+    text-align: center;
+    padding-top: 15%;
+    font-size: 40px;
+}
+.milk:hover{
+    transform: scale(1.02);
+    transition: all 0.5s ease-in-out;
+
+}
